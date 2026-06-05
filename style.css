@@ -1,0 +1,211 @@
+/* ==========================================
+   1. RESET & BASE STYLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Georgia', serif; /* Matching the creative, literary vibe */
+    color: #333;
+}
+
+body {
+    background-color: #fcebe6; /* Pinkish-cream base tone visible across sections */
+    overflow-x: hidden;
+}
+
+/* Full-screen section standard */
+section {
+    width: 100vw;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 10px;
+}
+
+/* ==========================================
+   2. SECTION SPECIFIC STYLES
+   ========================================== */
+
+/* --- SECTION 1: HERO --- */
+#hero {
+    background: url('images/hero-bg.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    color: #fff;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.scroll-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #aeddf2; /* Light blue capsule button */
+    color: #333;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* --- SECTION 2: ARTWORKS (Polaroid) --- */
+#artworks {
+    /* Export the retro stripes/halftone background as art-bg.jpg */
+    background: url('images/art-bg.jpg') no-repeat center center/cover;
+}
+
+.polaroid {
+    background: #fff;
+    padding: 20px 20px 40px 20px;
+    transform: rotate(-5deg); /* Slight tilt like the image */
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.15);
+    max-width: 350px;
+}
+
+.polaroid img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+}
+
+.polaroid .caption {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 15px;
+    font-family: 'Times New Roman', serif;
+}
+
+/* --- SECTION 3: VISUAL COLLAGE --- */
+#visual-collage {
+    /* Since this section is fully graphical, treat it as a full-page graphic */
+    background: url('images/collage-bg.jpg') no-repeat center center/cover;
+}
+
+/* --- SECTION 4: POEMS (3-Column Layout) --- */
+#poems {
+    /* Halftone pink/purple sunburst pattern background */
+    background: url('images/poems-bg.jpg') no-repeat center center/cover;
+}
+
+.poem-layout {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    width: 90%;
+    max-width: 1200px;
+    gap: 20px;
+}
+
+.poem-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    flex: 1;
+}
+
+/* Specific styling variants based on your images */
+.nature-poem { background-color: #d1ecf1; font-family: 'Courier New', monospace; }
+.mom-poem { background-color: #ffffff; text-align: center; }
+.words-poem { background-color: #e2f0d9; font-size: 0.9rem; }
+
+.poem-card h3 {
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+.poem-card p {
+    line-height: 1.8;
+    white-space: pre-line; /* Preserves line breaks from the poems */
+}
+
+/* --- SECTION 5: COSPLAY SHOWCASE --- */
+#cosplay {
+    background-color: #66b04b; /* Split green/red base */
+    background: linear-gradient(to right, #66b04b 75%, #dc5c69 25%);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+}
+
+.cosplay-layout {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+.cosplay-gallery {
+    flex: 3;
+    /* You can style an inner CSS Grid here for the multi-photo setup */
+}
+
+.side-title h2 {
+    font-size: 5rem;
+    color: #333;
+    writing-mode: vertical-rl; /* Makes text read vertically down the side */
+    letter-spacing: 15px;
+}
+
+/* --- SECTION 6: CONNECT & FOOTER --- */
+#connect {
+    background: url('images/connect-bg.jpg') no-repeat center center/cover;
+}
+
+.connect-box {
+    position: absolute;
+    top: 15%;
+    right: 15%;
+}
+
+.cta-link {
+    background-color: #004d4d;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+
+/* ==========================================
+   3. RESPONSIVE DESIGN (Mobile adjustments)
+   ========================================== */
+@media (max-width: 768px) {
+    .poem-layout {
+        flex-direction: column;
+    }
+    
+    #cosplay {
+        background: #66b04b;
+        flex-direction: column;
+    }
+    
+    .side-title h2 {
+        writing-mode: horizontal-tb;
+        font-size: 3rem;
+    }
+}
