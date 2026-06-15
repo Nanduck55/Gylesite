@@ -9,16 +9,15 @@
 
 html {
     scroll-behavior: smooth;
-    font-family: 'Georgia', serif; /* Matching the creative, literary vibe */
+    font-family: 'Georgia', serif; 
     color: #333;
 }
 
 body {
-    background-color: #fcebe6; /* Pinkish-cream base tone visible across sections */
+    background-color: #fcebe6; 
     overflow-x: hidden;
 }
 
-/* Full-screen section standard */
 section {
     width: 100vw;
     min-height: 100vh;
@@ -29,11 +28,6 @@ section {
     padding: 40px 10px;
 }
 
-/* ==========================================
-   2. SECTION SPECIFIC STYLES
-   ========================================== */
-
-/* --- SECTION 1: HERO --- */
 #hero {
     background: url('images/hero-bg.jpg') no-repeat center center/cover;
     display: flex;
@@ -63,7 +57,7 @@ section {
 .scroll-btn {
     display: inline-block;
     padding: 15px 40px;
-    background-color: #aeddf2; /* Light blue capsule button */
+    background-color: #aeddf2; 
     color: #333;
     text-decoration: none;
     border-radius: 50px;
@@ -72,7 +66,6 @@ section {
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-/* --- SECTION 2: ARTWORKS (Polaroid) --- */
 #artworks {
     /* Export the retro stripes/halftone background as art-bg.jpg */
     background: url('images/art-bg.jpg') no-repeat center center/cover;
@@ -115,7 +108,7 @@ section {
     display: flex;
     justify-content: space-around;
     align-items: stretch;
-    width: 90%;
+    width: 50%;
     max-width: 1200px;
     gap: 20px;
 }
